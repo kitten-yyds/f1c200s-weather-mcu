@@ -7,3 +7,6 @@ esp-idf version = v5.5.1
 | bootloader.bin | 0x0 |
 | partition-table.bin | 0x8000 |
 | f1c200s-weather-mcu.bin | 0x10000 |
+
+---
+![logo](./readme-img/kitten-yyds.png)
